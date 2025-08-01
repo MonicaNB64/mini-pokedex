@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- Contenedor principal de la Pokédex-->    
+<div class="principal">
+
+<!-- Boton para el activar el modo oscuro-->
+    <button id="botonOscuro">Dark Mode</button>
+
+<!-- Imagen principal con el logo de la Pokédex-->
+    <img src="pokedexlogo.png" alt="Logo de la Pokédex" class="logo">
+
+
+ <!-- Barra de búsqueda para ingresar el pokémon que se quiera obtener-->
+    <div class="busqueda">
+        <input type="text" id="barraBusqueda" placeholder="Enter the Pokémon's name or ID">
+        <button onclick="buscarPokemon()">Search</button>
+    </div>
+
+<!-- Mensaje de carga mientras se busca al Pokémon-->
+    <div class="carga" id="carga">
+    <p class="ocultar" id="mensajeCarga">Loading . . .</p>
+    </div>
+
+<!-- Contener con las principales informaciones del Pokémon-->
+    <div class="tarjeta ocultar" id="pokeInfo">
+        <img id="pokeImg"/>
+        <div id="contenedorTitulos">
+            <h3 id="pokeId"></h3><h2 id="pokeNombre"></h2>
+        </div>
+        <p><strong>Type(s) </strong><span id="pokeTipo"></span></p>
+        <p><strong>Height </strong><span id="pokeAltura"></span></p>
+        <p><strong>Weight </strong><span id="pokePeso"></span></p>
+        <p><strong>Abilities </strong><span id="pokeHabilidades"></span></p>
+    </div>
+
+<!--Botones de siguiente y anterior para navegar entre los Pokémon-->
+
+    <div class="navegar ocultar" id="botones">
+        <button id="botonAnterior">&lt;</button>
+        <button id="botonSiguiente">&gt;</button>
+    </div>
+
+<!-- Texto que aparece si hay alguna búsqueda erronéa-->
+    <p class="error" id="error"></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

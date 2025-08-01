@@ -1,0 +1,222 @@
+/* Estilo para el cuerpo*/
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("fondo.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Estilo para el contenedor principal*/
+
+.principal {
+    max-width: 400px;
+    width: 100%;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+}
+
+
+/* Estilo para la imagen del logo de la Pokédex*/
+
+.logo {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    max-width: 17rem;
+}
+
+
+/* Estilo para el contenedor de búsqueda*/
+
+.busqueda {
+    margin-bottom: 20px;
+}
+
+/* Estilo para la barra de búsqueda*/
+
+input {
+    padding: 10px;
+    width: 70%;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/* Estilo para el botón de búsqueda*/
+
+button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #ff4747;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Cambio de color al pasar el cursor por el botón de búsqueda*/
+
+button:hover {
+    background-color: #e03e3e;
+}
+
+/* Contenedor de la información del Pokémon*/
+
+.tarjeta {
+    margin-top: 20px;
+}
+
+
+/* Estilo al texto de error*/
+
+.error {
+    color: red;
+    font-weight: bold;
+}
+
+/* Estilo/ajuste a los párrafos de la información general*/
+p {
+    text-align: left;
+    padding: 5px;
+    margin-left: 15px;
+}
+
+/* Formato a la imagen del Pokémon*/
+
+#pokeImg {
+    padding-top: 5px;
+    width: 165px;
+    height: auto;
+}
+
+/* Estilo para el nombre del Pokémon*/
+
+#pokeNombre {
+    padding-top: 5px;
+}
+
+/* Estilos para el nombre y ID del Pokémon*/
+
+#contenedorTitulos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+h2 {
+    margin: 0;
+    font-size: 25px;
+}
+
+h3 {
+    margin: 0;
+    font-size: 20px;
+    color: #888;
+}
+
+/* Ocultar el contenedor de la información y los botones 
+    antes de ingresar el Pokémon*/
+
+.ocultar {
+    display: none;
+}
+
+/* Estilos para los botones de navegación*/
+
+.navegar {
+    padding-top: 2rem;
+}
+
+#botonSiguiente, #botonAnterior {
+    background-color: #21386E;
+    color: #FFCB05;
+    font-weight: bold;
+    margin: 0.3rem;
+}
+
+
+/* Estilo para el mensaje de carga*/
+
+#mensajeCarga {
+    font-weight: bold;
+    color: #333;
+}
+
+/* Estilo para el boton del modo oscuro*/
+
+#botonOscuro {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+#botonOscuro:hover {
+    background-color: #555;
+}
+
+/* Configuración y estilo para el modo oscuro*/
+
+.principal.dark {
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+.principal.dark input {
+    background-color: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+.principal.dark button {
+    background-color: #bb86fc;
+
+}
+
+.principal.dark button:hover {
+    background-color: #9c6ce4;
+}
+
+.principal.dark #botonOscuro {
+    background-color: white;
+    color: black;
+}
+
+.principal.dark h3 {
+    color: #aaa;
+}
+
+.principal.dark #mensajeCarga {
+    color: #ccc;
+}
+
+.principal.dark #botonAnterior {
+    background-color: #FFCB05;
+    color: #21386E;
+    font-weight: bold;
+    margin: 0.3rem;
+}
+
+.principal.dark #botonSiguiente {
+    background-color: #FFCB05;
+    color: #21386E;
+    font-weight: bold;
+    margin: 0.3rem;
+}
